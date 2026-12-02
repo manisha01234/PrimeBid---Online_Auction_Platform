@@ -1,2 +1,3 @@
-# PrimeBid---Online_Auction_Platform
-Online_Auction_Platform
+#Online Auction Platfrom 
+
+- Manisha mohapatra
